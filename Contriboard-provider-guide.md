@@ -1,0 +1,11 @@
+# Contriboard
+
+### Abstract
+
+Contriboard is meant to be simple, light and fast to learn tool for everyone from development teams to kids learning their own time schedule or just playing around with tickets. 
+Contriboard is web application which can be used with any device or browser. In Contriboard you may for example create boards with different backgrounds, create tickets to the board and share the board with other people.  
+
+
+## Components
+
+Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_channel=PS&sc_campaign=acquisition_ND&sc_publisher=google&sc_medium=ec2_b&sc_content=ec2_e&sc_detail=amazon.ec2&sc_category=ec2&sc_segment=85667382560&sc_matchtype=e&sc_country=ND&s_kwcid=AL!4422!3!85667382560!e!!g!!amazon.ec2&ef_id=VVGtCwAAAdVNpS3K:20150814064701:s) environment. 
