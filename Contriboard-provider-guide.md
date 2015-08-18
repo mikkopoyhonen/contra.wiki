@@ -13,6 +13,16 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 ### Programs
 
+**Docker**
+
+**Slugrunner**
+
+**Image service**
+
+**Jenkins**
+
+**Contriboard-ansible**
+
 
 ### Building up service
 
