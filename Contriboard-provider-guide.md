@@ -15,6 +15,14 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **Docker**
 
+[Docker](https://www.docker.com/whatisdocker) is being used to run components in containers. MongoDB, Redis, Contriboard-Client, Contriboard IO and Contriboard API are the main components of each Contriboard environment and they are being run in docker container.
+
+**Contriboard-API**
+
+**Contriboard-IO**
+
+**Contriboard-Client**
+
 **MongoDB**
 
 **Redis**
