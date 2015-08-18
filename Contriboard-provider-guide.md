@@ -8,4 +8,21 @@ Contriboard is web application which can be used with any device or browser. In 
 
 ## Components
 
+### Servers
 Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_channel=PS&sc_campaign=acquisition_ND&sc_publisher=google&sc_medium=ec2_b&sc_content=ec2_e&sc_detail=amazon.ec2&sc_category=ec2&sc_segment=85667382560&sc_matchtype=e&sc_country=ND&s_kwcid=AL!4422!3!85667382560!e!!g!!amazon.ec2&ef_id=VVGtCwAAAdVNpS3K:20150814064701:s) environment. 
+
+### Programs
+
+
+### Building up service
+
+### 
+
+## Environments
+
+### Production
+
+### System under testing (SUT-CB)
+
+### Foreman
+
