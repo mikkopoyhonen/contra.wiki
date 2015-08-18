@@ -41,7 +41,11 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **HaProxy**
 
+[http://www.haproxy.org/#desc](Haproxy) is used to handle API/IO traffic and forward requests to right servers.
+
 **Keepalived**
+
+[http://www.keepalived.org/](Keepalived) is used to check availability of Haproxy slave and master servers. And allows another server to take control if other crashes or is unavailable. This gives the service a great amount of redundancy. 
 
 **Jarmo**
 
