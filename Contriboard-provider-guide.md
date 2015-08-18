@@ -15,6 +15,10 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **Docker**
 
+**MongoDB**
+
+**Redis**
+
 **Slugrunner**
 
 **Image service**
@@ -22,6 +26,15 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 **Jenkins**
 
 **Contriboard-ansible**
+
+**HaProxy**
+
+**Keepalived**
+
+**Grafana**
+
+**Influxdb**
+
 
 
 ### Building up service
