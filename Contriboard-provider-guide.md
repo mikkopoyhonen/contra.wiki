@@ -19,6 +19,8 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **Redis**
 
+**Github**
+
 **Slugrunner**
 
 **Image service**
@@ -31,15 +33,12 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **Keepalived**
 
+**Jarmo**
+
 **Grafana**
 
 **Influxdb**
 
-
-
-### Building up service
-
-### 
 
 ## Environments
 
@@ -49,3 +48,19 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 ### Foreman
 
+## Building up environments
+
+### Production
+
+### Sut-CB
+
+### Foreman
+
+
+## Updating environments
+
+### Production
+
+### Sut-CB
+
+### Foreman
