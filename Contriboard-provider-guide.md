@@ -21,6 +21,8 @@ Contriboard service is being run at [Amazon EC2](https://aws.amazon.com/ec2/?sc_
 
 **Github**
 
+**AWS Management console**
+
 **Slugrunner**
 
 **Image service**
